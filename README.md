@@ -10,7 +10,7 @@ I'm a full stack developer with 3 years of experience, working with Next.js, Typ
 - **StreamVerse**, multi-streaming mobile app. I built the whole back end, which sends one live video to several platforms at once.
 - **SkinSync**, facial analysis mobile app. I built the whole back end: logins, photo uploads, facial analysis and payments through Apple and Google.
 
-The code for these projects is private. The code for my [portfolio](https://github.com/Subhan-ui/portfolio) is public.
+The code for my [portfolio](https://github.com/Subhan-ui/portfolio) is public. My daily work is on my other account, [Subhan-ui-1](https://github.com/Subhan-ui-1).
 
 ### Skills
 
